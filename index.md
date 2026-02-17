@@ -6,4 +6,4 @@ Ad Tag Analyzer is a Chrome extension for inspecting ad tag events, trigger cont
 - [Privacy Policy](./privacy-policy.md)
 
 ## Support
-For support requests, contact: `you@example.com`
+For support requests, contact: `adtaganalyzers@gmail.com`

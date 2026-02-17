@@ -40,4 +40,4 @@ We aim to minimize retained data and keep processing local to the user’s brows
 We may update this policy from time to time. Any updates will be posted at this URL with a revised “Last updated” date.
 
 ## 9. Contact
-For support or privacy questions, contact: `you@example.com`
+For support or privacy questions, contact: `adtaganalyzers@gmail.com`
